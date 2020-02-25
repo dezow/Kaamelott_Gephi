@@ -1,7 +1,8 @@
 import os
 import csv
-path = os.getcwd()+'/'
+import networkx as nx
 
+path = os.getcwd()+'/'
 quel_livre = input("Quel livre de Kaamelott ? :\n")
 
 # Partie 0 - Preprocess & écriture CSV
@@ -123,9 +124,15 @@ for scene in liste_scenes :
 #    print(position)
     couples_comptage[position][2]+=1
 
-# Ecriture 
-write_in_csv('nodes', noms_comptage)
-write_in_csv('edges', couples_comptage)
+# Ecriture CSV
+#write_in_csv('nodes', noms_comptage)
+#write_in_csv('edges', couples_comptage)
+
+# Ecriture gephx
+G = nx.Graph()
+G.add_nodes_from(noms_comptage)
+G.add_edges_from(couples_comptage)
+#nx.write_gexf(G,"gephi_kaamelott_tome_"+quel_livre+".gexf")
 
 # Check final
 
