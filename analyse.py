@@ -1,8 +1,8 @@
 import os
 import csv
 import networkx as nx
-path = os.getcwd()+'/'
 
+path = os.getcwd()+'/'
 quel_livre = input("Quel livre de Kaamelott ? :\n")
 
 # Partie 0 - Preprocess & écriture CSV
@@ -67,7 +67,7 @@ def noeuds(liste):
   return(noms_double_clean, noms_uniques)
 
 
-# Construis un tableau de couples de forme [(A,B),(A,C),(B,C)]
+# Construis un tableau de couples de forme [{A,B},{A,C},{B,C}] -> ensembles pratiques pour la recherche {A,B} = {B,A} et initialise aussi une liste identique pour compter les occurences de chaque edge
 def couples(liste_de_strings):
   for j in range(len(liste_de_strings)):
     for k in range(j+1,len(liste_de_strings)):
@@ -124,9 +124,20 @@ for scene in liste_scenes :
 #    print(position)
     couples_comptage[position][2]+=1
 
-# Ecriture 
-write_in_csv('nodes', noms_comptage)
-write_in_csv('edges', couples_comptage)
+# Ecriture CSV
+#write_in_csv('nodes', noms_comptage)
+#write_in_csv('edges', couples_comptage)
+
+# Ecriture gephx
+G = nx.Graph()
+
+# Formatage des noeuds
+for i in range(len(noms_comptage)):
+  G.add_nodes_from([(str(noms_comptage[i][0]),{'value':float(noms_comptage[i][1])})])
+
+couples_comptage_gephi = [(x[0], x[1], {'value':int(x[2])}) for x in couples_comptage]
+G.add_edges_from(couples_comptage_gephi)
+nx.write_gexf(G,"gephi_kaamelott_tome_"+quel_livre+".gexf")
 
 # Check final
 
@@ -136,20 +147,3 @@ print(noms_comptage)
 #print(len(noms_couples))
 #print(liste_scenes)
 #print(noms_couples)
-
-#%% Write in gephi
-
-G = nx.Graph()
-
-# formatage des noeuds
-for i in range(len(noms_comptage)):
-    G.add_nodes_from([(str(noms_comptage[i][0]),{'value':float(noms_comptage[i][1])})])
-
-# formatage des liens
-edges = list()
-for i in range(len(couples_comptage)):
-    edges.append((str(couples_comptage[i][0]),str(couples_comptage[i][1]),{'value':int(couples_comptage[i][2])}))
-
-G.add_edges_from(edges)
-
-nx.write_gexf(G,"gephi_kaamelott_tome_"+quel_livre+".gexf")
