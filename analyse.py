@@ -67,7 +67,7 @@ def noeuds(liste):
   return(noms_double_clean, noms_uniques)
 
 
-# Construis un tableau de couples de forme [(A,B),(A,C),(B,C)]
+# Construis un tableau de couples de forme [{A,B},{A,C},{B,C}] -> ensembles pratiques pour la recherche {A,B} = {B,A} et initialise aussi une liste identique pour compter les occurences de chaque edge
 def couples(liste_de_strings):
   for j in range(len(liste_de_strings)):
     for k in range(j+1,len(liste_de_strings)):
