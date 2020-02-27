@@ -2380,7 +2380,7 @@ PERCEVAL — Vous êtes prêt à décoder ?
 
 LANCELOT — Bien sûr.
 
-PERCEVAL— En tout cas, chapeau pour le code ! Moi, je me suis creusé le système pendant tout le trajet pour trouver une clé : pas moyen !
+PERCEVAL — En tout cas, chapeau pour le code ! Moi, je me suis creusé le système pendant tout le trajet pour trouver une clé : pas moyen !
 
 LANCELOT — Vous me donnez le message ?
 
@@ -3323,7 +3323,7 @@ VENEC — Des bandits… Non, des gars futés ! Enfin là, moi, j’arrête… Q
 
 ARTHUR (regardant Yvain et Gauvain) — Mais qu’est-ce que je vais faire de vous ?
 
-PÈRE BLAISE— Peut-être qu’ils sont pas faits pour être Chevaliers !
+PÈRE BLAISE — Peut-être qu’ils sont pas faits pour être Chevaliers !
 
 ARTHUR — Qu’est-ce que vous voulez qu’ils soient d’autre ? Ils sont de sang royal… (désignant Gauvain) Celui-là par moi (désignant Yvain) et celui-là par alliance.
 
@@ -3468,7 +3468,7 @@ TUMET (embarrassée) — Il dort pas toujours de ce côté…
 
 AZILIZ secoue ARTHUR qui se réveille en sursaut.
 
-ARTHUR ; — Ho ! Qu’est-ce qui se passe ?
+ARTHUR — Ho ! Qu’est-ce qui se passe ?
 
 AZILIZ — Comment ça se fait que vous dormez là ?
 
@@ -3749,7 +3749,7 @@ LANCELOT — Oui, après-demain dans deux jours.
 
 PERCEVAL — Comment vous voulez dire ?
 
-LANCELOT— Dans deux jours ou après-demain, c’est pareil !
+LANCELOT — Dans deux jours ou après-demain, c’est pareil !
 
 PERCEVAL — Bah ça dépend à partir de quand !
 
@@ -7164,7 +7164,7 @@ LANCELOT — Encore une fois, vous me voyez confus, Dame Séli, mais je vous rap
 
 GUENIÈVRE — C’est vrai que c’est pas très propre…
 
-SÉLI. — Pas très propre ? On est assis dans une fosse à purin ! (regardant ses manches) Ah, et puis ces fringues de clodos, je peux plus les voir !
+SÉLI — Pas très propre ? On est assis dans une fosse à purin ! (regardant ses manches) Ah, et puis ces fringues de clodos, je peux plus les voir !
 
 GUENIÈVRE — C’est vrai, que ça non plus, c’est pas très propre…
 
@@ -7753,7 +7753,7 @@ LANCELOT — Oui sauf que je vous signale qu’ils sont partis depuis hier matin
 
 ARTHUR — Les Saxons sont partis ?
 
-LANCELOT— D’après les éclaireurs, ils ont abandonné leur dernier campement.
+LANCELOT — D’après les éclaireurs, ils ont abandonné leur dernier campement.
 
 ARTHUR — Je comprends plus rien, moi.
 
@@ -8342,7 +8342,7 @@ LA DAME DU LAC (OVER, en colère) — Mais vous n’avez aucune logique, mon pau
 
 ARTHUR — Mais j’ai pas besoin, normalement, puisque vous me guidez !
 
-LA DAME DU LAC. (OVER) — Je vous guide, je vous guide… Il faut bien, vous vous débrouillez comme un manche !
+LA DAME DU LAC (OVER) — Je vous guide, je vous guide… Il faut bien, vous vous débrouillez comme un manche !
 
 ARTHUR — Mais vous me guidez pas, vous êtes encore plus paumée que moi, venez pas me la jouer !
 
@@ -9207,7 +9207,7 @@ LANCELOT — Bah, je viens de croiser Père Blaise qui sortait d’ici.
 
 ARTHUR — Oui, il était là. M’enfin, il a eu besoin d’aller faire je sais pas quoi…
 
-LANCELOT— Il m’a dit que vous lui aviez demandé de sortir…
+LANCELOT — Il m’a dit que vous lui aviez demandé de sortir…
 
 ARTHUR — Bon bah ça va, maintenant ! Je vous dis que j’ai pas besoin de vous parler seul à seul ! Si je vire l’autre, je me retrouve seul et du coup, on est seul à seul, c’est tout !
 

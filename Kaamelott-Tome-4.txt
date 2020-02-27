@@ -2861,7 +2861,7 @@ LANCELOT — Encore la Darne du Lac ?
 
 ARTHUR — Ouais…
 
-IA DAME DU LAC — Je suis désolée de vous déranger mais j’ai entendu dire qu’il y en avait certains dans votre entourage qui remettaient mon existence en question. Rapport au fait qu’ils me voient pas…
+LA DAME DU LAC — Je suis désolée de vous déranger mais j’ai entendu dire qu’il y en avait certains dans votre entourage qui remettaient mon existence en question. Rapport au fait qu’ils me voient pas…
 
 ARTHUR — Et c’est maintenant que vous l’entendez dire, ça ? Eh ben il serait temps ! Je vous signale quand même que ça fait des années que tout le monde se paye ma gueule et me prend pour un givré de première avec cette histoire !
 
@@ -5307,7 +5307,7 @@ LE MAÎTRE D’ARMES (souriant) — Libre à vous de vous suicider à petit feu 
 
 PERCEVAL — C’est vrai, ce qu’on dit ? Que vous bouffez que des graines ?
 
-LE MAÎTRE D’ARMÉS — Je ne bouffe pas de graines ! Des fruits séchés, des fèves, des lentilles et surtout beaucoup d’eau et jamais d’alcool.
+LE MAÎTRE D’ARMES — Je ne bouffe pas de graines ! Des fruits séchés, des fèves, des lentilles et surtout beaucoup d’eau et jamais d’alcool.
 
 ARTHUR — Eh ben… Vous vous emmerdez pas, pendant les repas ?
 
@@ -5757,7 +5757,7 @@ LANCELOT s’est approché de la table.
 
 ARTHUR (appelant) — Seigneur Lancelot ! (surpris de sa présence) Ah bah, il est là. (à Lancelot) Est-ce que… comment dire… ?
 
-LANCELOT : — Le cadeau pour la Reine ?
+LANCELOT — Le cadeau pour la Reine ?
 
 ARTHUR — Oui, voilà…
 
@@ -10167,7 +10167,7 @@ PÈRE BLAISE (hautain) — Il y a pas que le bracelet, il y a le reste aussi.
 
 LÉODAGAN — Quel reste ? Attention hein, je sais pas ce que vous me faites mais j’ai pas une tête à chapeaux, je vous préviens !
 
-PÈRE BLAISE— On vous accuse pas…
+PÈRE BLAISE — On vous accuse pas…
 
 ARTHUR — Non mais ça pourrait venir… (à Léodagan) C’est pas vous qui descendez les sacs aux retours de quêtes ?
 
@@ -10181,7 +10181,7 @@ ARTHUR — Ben, entre les trucs que vous me laissez et ceux que vous vous mettez
 
 LÉODAGAN (hurlant) — Non mais c’est pas croyable d’entendre ça !
 
-PÈRE BLAISE— On va peut-être se calmer…
+PÈRE BLAISE — On va peut-être se calmer…
 
 LÉODAGAN — Des bracelets, je peux m’en payer deux cents si j’ai envie !
 

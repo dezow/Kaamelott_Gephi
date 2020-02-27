@@ -7756,7 +7756,7 @@ CALOGRENANT — Vous voyez bien que ça va nulle part !
 
 ARTHUR — Ah bon ?
 
-PÈRE BIAISE — Prononcez l’arrêt des combats ou n’importe quoi d’autre !
+PÈRE BLAISE — Prononcez l’arrêt des combats ou n’importe quoi d’autre !
 
 ARTHUR (se rendormant) — … qu’à faire à mort…
 
@@ -8568,7 +8568,7 @@ LANCELOT — Sire !
 
 ARTHUR — Ben je suis… je suis… C’est moi, quoi ! Vous êtes givré !
 
-LA DAME DU LAC : (à Arthur) — Mais… vous m’entendez pas ?
+LA DAME DU LAC (à Arthur) — Mais… vous m’entendez pas ?
 
 LANCELOT — Si, je vous entends !
 
@@ -9515,7 +9515,7 @@ La journée se termine à la taverne. PERCEVAL, et KARADOC sont éreintés.
 
 PERCEVAL — Tiens, je ferais bien une partie de quelque chose…
 
-KARADOC; — Vous voulez qu’on fasse un cul-de-chouette ?
+KARADOC — Vous voulez qu’on fasse un cul-de-chouette ?
 
 PERCEVAL — Non, pas ça, c’est trop compliqué. Non, un truc qui se joue vite !
 
@@ -9549,7 +9549,7 @@ LE TAVERNIER (désignant les dés) — J'ai pris les dés machinalement mais je 
 
 PERCEVAL — On fait un Sloubi, pour rigoler.
 
-KARADOC: — Et ça se joue avec, des dés ?
+KARADOC — Et ça se joue avec, des dés ?
 
 PERCEVAL — On peut jouer avec des dés mais c’est pas important, ça.
 
@@ -9561,7 +9561,7 @@ LE TAVERNIER — Heu… non.
 
 PERCEVAL — Bon ben ça fait rien. On joue avec les dés.
 
-KARADOC: — On l’aurait su avant, on aurait taillé les bouts de bois.
+KARADOC — On l’aurait su avant, on aurait taillé les bouts de bois.
 
 PERCEVAL — Non à la limite, ce qui serait pas mal : (au Tavernier suggérant une hauteur avec sa main) est-ce que vous avez assez de dés pour remplir un seau comme ça ?
 
@@ -9647,7 +9647,7 @@ KARADOC — Je sais plus compter après cent seize.
 
 PERCEVAL — Sans déconner, vous pouviez pas le dire avant ?
 
-KARADOC; — J’y ai pas pensé…
+KARADOC — J’y ai pas pensé…
 
 LE TAVERNIER — Qu’est-ce qu’on fait, on arrête ?
 
@@ -10302,7 +10302,7 @@ LANCELOT — Jusque-là, c’est quand même abordable, non ?
 
 ARTHUR — Donc, un exemple pour vous, Perceval. Avez-vous bien mangé à midi ?
 
-PERCEVAL. — Bah oui !
+PERCEVAL — Bah oui !
 
 ARTHUR — Non mais en code, abruti ! Qu’est-ce que j’en ai à foutre de ce que vous avez mangé ?
 
@@ -10493,7 +10493,7 @@ VENEC — Mais c’est entre amis ! Il paraît que c’est toléré quand c’es
 
 ARTHUR (ironique) — Oui, bien sur ! C'est ça que j’ai mis dans la loi : les jeux d’argent sont interdits sauf entre amis ! C’est pas la loi débile, déjà ! Donc vous, la seule chose qui a changé depuis la loi, c’est que tous les clodos et traîne-patins du coin sont devenus vos amis !
 
-VENEC : — Les lois, ça s’interprète…
+VENEC — Les lois, ça s’interprète…
 
 ARTHUR — Je comprends. De mon côté, je vais bien me débrouiller à en interpréter une pour vous faire descendre en cabane !
 
@@ -11137,7 +11137,7 @@ KARADOC — Ou des fois, il met une saucisse au bout pour mettre au-dessus du fe
 
 CALOGRENANT — J’en reviens pas ! Le Chef ! Il aurait pu buter le Chef ! La guerre serait finie, on serait déjà sur le chemin du retour !
 
-PERCEVAL, — Vous savez, il faudrait que vous preniez cinq minutes pour lui apprendre à se battre !
+PERCEVAL — Vous savez, il faudrait que vous preniez cinq minutes pour lui apprendre à se battre !
 
 CALOGRENANT — Figurez-vous que j’ai quand même autre chose à faire !
 
@@ -12452,7 +12452,7 @@ ARTHUR saisit Excalibur dans son fourreau et la jette au sol.
 
 ARTHUR — Vous la voulez ? Tenez ! Vous n'avez qu’à la donner à Perceval, il paraît qu’il a un destin plus grand que le mien ! Et puis confiez-lui la Quête du Graal, tant que vous y êtes ! Ah, je me marre ! Le Graal, je sais pas où il est mais il va y rester, ça c’est sûr !
 
-LA DAME OU LAC (paniquée) — Mais si vous laissez tomber, je vais me faire éradiquer !
+LA DAME DU LAC (paniquée) — Mais si vous laissez tomber, je vais me faire éradiquer !
 
 ARTHUR — De quoi « éradiquer » ?
 
@@ -12526,7 +12526,7 @@ LA DAME DU LAC (OFF) Ah non, non. Il y a rien, je vous ai dit. C’est une quêt
 
 ARTHUR — Ah, mais c’est naze ! Je suis désolé, je prends pas l’or !
 
-DAME DU LAC (OFF) — Mais pourquoi ?
+LA DAME DU LAC (OFF) — Mais pourquoi ?
 
 ARTHUR — Parce que ! Vous prenez pour un môme, de me filer un truc pareil ?
 
